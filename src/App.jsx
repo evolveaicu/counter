@@ -7,10 +7,10 @@ function App() {
     xyz(count +1);
   };
     const decrement = () => {
-    setCount(count -1);
+    xyz(count -1);
   };
     const reset = () => {
-    setCount(0);
+    xyz(0);
   };
 
 
